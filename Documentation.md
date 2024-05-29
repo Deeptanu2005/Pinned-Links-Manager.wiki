@@ -41,4 +41,4 @@ Pinned Links Manager features a responsive design, ensuring optimal viewing and 
 
 ## Additional Resources
 
-For more information or assistance, you can refer to the [Home](link-to-home-page) page or [contact](link-to-contact-page) the developer.
+For more information or assistance, you can refer to the [Home](https://github.com/Deeptanu2005/Pinned-Links-Manager/wiki) page.
