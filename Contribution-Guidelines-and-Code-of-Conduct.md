@@ -63,4 +63,4 @@ To contribute code, follow these steps:
 
 ## Code of Conduct
 
-Pinned Links Manager follows the Contributor Covenant Code of Conduct to ensure a welcoming and inclusive community. Please review the [Code of Conduct](CODE_OF_CONDUCT.md) for details on expected behavior and enforcement guidelines.
+Pinned Links Manager follows the Contributor Covenant Code of Conduct to ensure a welcoming and inclusive community. Please review the [Code of Conduct](https://github.com/Deeptanu2005/Pinned-Links-Manager/blob/main/CODE_OF_CONDUCT.md) for details on expected behavior and enforcement guidelines.
