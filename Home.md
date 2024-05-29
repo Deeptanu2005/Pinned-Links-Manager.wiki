@@ -4,6 +4,8 @@
 
 Welcome to the official wiki for Pinned Links Manager! Pinned Links Manager is a simple web application designed to help you manage and categorize your favorite links. Whether it's educational resources, professional websites, or any other URLs you frequently visit, this tool allows you to organize them efficiently.
 
+<img width="1308" alt="UI" src="https://github.com/Deeptanu2005/Pinned-Links-Manager/assets/123863315/51966093-6e75-4836-b08a-bceb87963697">
+
 ## Purpose
 
 The purpose of this wiki is to provide comprehensive documentation and resources for users and contributors of Pinned Links Manager. You'll find guides on installation, usage, contribution guidelines, and more. Additionally, this wiki serves as a central hub for project-related information such as the current status, roadmap, and future additions.
