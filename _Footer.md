@@ -1,5 +1,3 @@
----
-
 ## Navigation
 
 [Documentation](https://github.com/Deeptanu2005/Pinned-Links-Manager/wiki/Documentation) |
