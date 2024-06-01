@@ -11,4 +11,7 @@
 [License Information](https://github.com/Deeptanu2005/Pinned-Links-Manager/wiki/License-Information)
 
 
-© 2024 Deeptanu Sen. All rights reserved.
+© 2024 Deeptanu Sen
+
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/Deeptanu2005/Pinned-Links-Manager/blob/main/LICENSE) file for more details.
+

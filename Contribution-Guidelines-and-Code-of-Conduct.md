@@ -38,28 +38,31 @@ To contribute code, follow these steps:
     ```bash
     git clone https://github.com/your-username/Pinned-Links-Manager.git
     ```
-
-3. **Create a Branch**: Create a new branch for your feature or bug fix.
+3. **Navigate to the project directory:**
+    ```
+    cd Pinned-Links-Manager
+    ```
+4. **Create a Branch**: Create a new branch for your feature or bug fix.
 
     ```bash
     git checkout -b feature/your-feature-name
     ```
 
-4. **Make Your Changes**: Make your changes to the code.
-5. **Commit Your Changes**: Commit your changes with a clear and descriptive commit message.
+5. **Make Your Changes**: Make your changes to the code.
+6. **Commit Your Changes**: Commit your changes with a clear and descriptive commit message.
 
     ```bash
     git add .
     git commit -m "Add feature: Your feature description"
     ```
 
-6. **Push to Your Fork**: Push your changes to your forked repository.
+7. **Push to Your Fork**: Push your changes to your forked repository.
 
     ```bash
     git push origin feature/your-feature-name
     ```
 
-7. **Create a Pull Request**: Go to the original repository and create a pull request from your fork and branch. Provide a clear and descriptive title and description for your pull request.
+8. **Create a Pull Request**: Go to the original repository and create a pull request from your fork and branch. Provide a clear and descriptive title and description for your pull request.
 
 ## Code of Conduct
 
